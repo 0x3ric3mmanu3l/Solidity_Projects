@@ -1,0 +1,10 @@
+{
+  "contracts/HelloWorld.sol": {
+    "__sources__": {
+      "contracts/HelloWorld.sol": {
+        "content": "//SPDX-License-Identifier: MIT\npragma solidity ^0.8.34;\n\ncontract HelloWorld{\n  string public greet = \"HelloWorld\";\n}",
+        "file": "contracts/HelloWorld.sol"
+      }
+    }
+  }
+}
